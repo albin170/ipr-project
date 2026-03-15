@@ -1,6 +1,6 @@
 // Henosis User Data & State Management
 const DEFAULT_USER = {
-  name: 'Alex Johnson',
+  name: 'Albin Binu',
   avatar: '👤',
   dietType: 'all',
   goals: {
